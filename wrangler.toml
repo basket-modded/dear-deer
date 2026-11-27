@@ -1,0 +1,7 @@
+name = "dear-deer"
+compatibility_date = "2026-11-27"
+pages_build_output_dir = "dist"
+
+# Cloudflare Pages automatically picks up /functions/api/room.js.
+# The function uses an edge-local WebSocket relay, so no secrets or paid
+# services are needed for the default public deployment.
